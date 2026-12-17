@@ -10,7 +10,7 @@
         "代理"
       ],
       "r18": true,
-      "premiumUrl": "https://archiveofourown.org/"
+      "premiumUrl": "https:\/\/archiveofourown.org\/"
     },
     {
       "id": "e-hentai",
@@ -21,7 +21,7 @@
         "代理"
       ],
       "r18": true,
-      "premiumUrl": "https://e-hentai.org/"
+      "premiumUrl": "https:\/\/e-hentai.org\/"
     },
     {
       "id": "fanqie",
@@ -32,7 +32,7 @@
         "直连"
       ],
       "r18": false,
-      "url": "https://fanqienovel.com/"
+      "url": "https:\/\/fanqienovel.com\/"
     },
     {
       "id": "haitang",
@@ -43,7 +43,7 @@
         "代理"
       ],
       "r18": true,
-      "premiumUrl": "https://www.lmebooks.com/"
+      "premiumUrl": "https:\/\/www.lmebooks.com\/"
     },
     {
       "id": "hanwujinian",
@@ -54,7 +54,7 @@
         "直连"
       ],
       "r18": false,
-      "url": "https://m.hanwujinian.com/"
+      "url": "https:\/\/m.hanwujinian.com\/"
     },
     {
       "id": "jimeiping",
@@ -64,7 +64,7 @@
         "小说"
       ],
       "r18": false,
-      "url": "https://qqditu.com/"
+      "url": "https:\/\/qqditu.com\/"
     },
     {
       "id": "mirror-fiction",
@@ -76,7 +76,7 @@
         "代理"
       ],
       "r18": false,
-      "url": "https://www.mirrorfiction.com/"
+      "url": "https:\/\/www.mirrorfiction.com\/"
     },
     {
       "id": "jjwxc",
@@ -87,18 +87,18 @@
         "直连"
       ],
       "r18": false,
-      "url": "https://m.jjwxc.net/"
+      "url": "https:\/\/m.jjwxc.net\/"
     },
     {
       "id": "manta",
       "name": "Manta",
-      "description": "以英文条漫为主，可从首页查看连载和完结作品。",
+      "description": "以英文韩漫为主，可从首页查看连载和完结作品。",
       "tags": [
         "漫画",
         "代理"
       ],
       "r18": false,
-      "url": "https://manta.net/"
+      "url": "https:\/\/manta.net\/"
     },
     {
       "id": "myrics",
@@ -109,7 +109,7 @@
         "代理"
       ],
       "r18": true,
-      "premiumUrl": "https://www.myrics.com/"
+      "premiumUrl": "https:\/\/www.myrics.com\/"
     },
     {
       "id": "pixiv-novels",
@@ -120,7 +120,7 @@
         "代理"
       ],
       "r18": true,
-      "premiumUrl": "https://www.pixiv.net/novel/"
+      "premiumUrl": "https:\/\/www.pixiv.net\/novel\/"
     },
     {
       "id": "po18",
@@ -131,7 +131,7 @@
         "代理"
       ],
       "r18": true,
-      "premiumUrl": "https://www.po18.tw/"
+      "premiumUrl": "https:\/\/www.po18.tw\/"
     },
     {
       "id": "shubl",
@@ -142,7 +142,7 @@
         "直连"
       ],
       "r18": false,
-      "url": "https://www.shubl.com/"
+      "url": "https:\/\/www.shubl.com\/"
     },
     {
       "id": "tapas",
@@ -154,7 +154,7 @@
         "代理"
       ],
       "r18": false,
-      "url": "https://tapas.io/"
+      "url": "https:\/\/tapas.io\/"
     },
     {
       "id": "tianxilang",
@@ -166,7 +166,7 @@
         "直连"
       ],
       "r18": false,
-      "url": "https://www.txl1.com/"
+      "url": "https:\/\/www.txl1.com\/"
     },
     {
       "id": "webtoon",
@@ -177,7 +177,7 @@
         "代理"
       ],
       "r18": false,
-      "url": "https://www.webtoons.com/"
+      "url": "https:\/\/www.webtoons.com\/"
     },
     {
       "id": "changpei",
@@ -188,7 +188,7 @@
         "直连"
       ],
       "r18": false,
-      "url": "https://m.gongzicp.com/"
+      "url": "https:\/\/m.gongzicp.com\/"
     }
   ]
 }
