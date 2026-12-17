@@ -1,0 +1,46 @@
+{
+  "format": "valstrax-notices",
+  "version": 1,
+  "notices": [
+    {
+      "title": "欢迎使用 Valstrax",
+      "time": "2026-12-17 00:50",
+      "content": "欢迎使用 Valstrax！首版主要提供课表，网页推荐和本地阅读，其他功能还不多。\n\n首页上方公告提醒栏可以在公告内点击不再提醒即可不再展示\n\n如果你有想用但目前还没有的功能，欢迎到「我的 → 关于 → 邮件反馈」告诉我。说说你想用它做什么，比只写一个功能名更有帮助。\n\n后续更新和使用说明会在公告页发布。谢谢你来试用！",
+      "type": "通知",
+      "pinned": true,
+      "important": true,
+      "requiresConfirmation": true,
+      "pre": false
+    },
+    {
+      "title": "如何使用课表",
+      "time": "2026-12-17 00:45",
+      "content": "课表采用 AI 自主适配，你只需要复制 AI 提示词，连同你的学校的课表和作息时间表一起发给 AI 让它生成文件，然后导入到本软件即可\n\n课表有对比功能，可以把你的课表和好友的课表放一起对比看了，只需要一键导入导出",
+      "type": "通知",
+      "pinned": false,
+      "important": false,
+      "requiresConfirmation": false,
+      "pre": false
+    },
+    {
+      "title": "Premium 会员功能介绍",
+      "time": "2026-12-17 09:36",
+      "content": "当前仅有解锁网站推荐R18网站显示权限",
+      "type": "通知",
+      "pinned": true,
+      "important": true,
+      "requiresConfirmation": false,
+      "pre": true
+    },
+    {
+      "title": "关于阅读网站推荐",
+      "time": "2026-12-17 00:40",
+      "content": "直连标志：代表该网站可以直接使用国内网络环境连接\n代理标志：代表该网站为国外网站",
+      "type": "通知",
+      "pinned": false,
+      "important": false,
+      "requiresConfirmation": false,
+      "pre": false
+    }
+  ]
+}
