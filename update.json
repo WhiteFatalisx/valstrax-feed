@@ -8,10 +8,12 @@
         "远程配置迁移至 GitHub。",
         "为受支持的 GitHub 资源增加连接回退。"
       ],
-      "downloadUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.4/Valstrax-26.12.18.4.apk",
-      "apkUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.4/Valstrax-26.12.18.4.apk",
+      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.4\/Valstrax-26.12.18.4.apk",
       "forceUpdate": false,
-      "autoCheck": true
+      "autoCheck": true,
+      "updatedAt": "2026-12-18 02:27",
+      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.4\/Valstrax-26.12.18.4.apk",
+      "history": []
     }
   }
 }
