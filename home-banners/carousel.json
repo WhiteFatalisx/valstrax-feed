@@ -1,0 +1,13 @@
+{
+  "banners": [
+    {
+      "id": "banner-30bade89-c044-4592-baf9-1e4112ffb4b1",
+      "image": "img-180c1dc1-abed-4d19-ad73-0f6d3de94ee2.webp",
+      "title": "欢迎使用本软件",
+      "summary": "暂无轮播图",
+      "action": {
+        "type": "none"
+      }
+    }
+  ]
+}
