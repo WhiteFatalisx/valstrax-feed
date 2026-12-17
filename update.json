@@ -1,19 +1,32 @@
 {
   "packages": {
     "app.valstrax.box": {
-      "versionName": "26.12.18.4",
-      "buildCode": 245,
+      "versionName": "26.12.18.15",
+      "buildCode": 246,
       "publishedAt": "2026-12-18T02:23:04+08:00",
       "changes": [
-        "远程配置迁移至 GitHub。",
-        "为受支持的 GitHub 资源增加连接回退。"
+        "新增网络设置"
       ],
-      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.4\/Valstrax-26.12.18.4.apk",
-      "forceUpdate": false,
+      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.5\/Valstrax-26.12.18.5.apk",
+      "forceUpdate": true,
       "autoCheck": true,
-      "updatedAt": "2026-12-18 02:27",
-      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.4\/Valstrax-26.12.18.4.apk",
-      "history": []
+      "updatedAt": "2026-12-18 02:50",
+      "history": [
+        {
+          "versionName": "26.12.18.4",
+          "buildCode": 245,
+          "updatedAt": "2026-12-18 02:27",
+          "changes": [
+            "远程配置迁移至 GitHub。",
+            "为受支持的 GitHub 资源增加连接回退。"
+          ],
+          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.4\/Valstrax-26.12.18.4.apk",
+          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.4\/Valstrax-26.12.18.4.apk",
+          "forceUpdate": false,
+          "autoCheck": true
+        }
+      ],
+      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.5\/Valstrax-26.12.18.5.apk"
     }
   }
 }
