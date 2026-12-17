@@ -6,8 +6,8 @@
       "name": "云析",
       "developer": "CYQawa",
       "description": "解析网盘和视频分享链接，支持下载和在线预览。",
-      "url": "https://github.com/CYQawa/YunX",
-      "icon": "https://cdn.jsdelivr.net/gh/CYQawa/YunX@master/fastlane/metadata/android/zh-CN/images/icon.png",
+      "url": "https:\/\/github.com\/CYQawa\/YunX",
+      "icon": "https:\/\/cdn.jsdelivr.net\/gh\/CYQawa\/YunX@master\/fastlane\/metadata\/android\/zh-CN\/images\/icon.png",
       "category": "网盘",
       "platforms": [
         "Android"
@@ -21,8 +21,8 @@
       "name": "椒盐音乐",
       "developer": "不要糖醋放椒盐",
       "description": "本地音乐播放器，支持多种音频格式和歌词显示。",
-      "url": "https://moriafly.com/saltplayer/",
-      "icon": "https://moriafly.com/spa.png",
+      "url": "https:\/\/moriafly.com\/saltplayer\/",
+      "icon": "https:\/\/moriafly.com\/spa.png",
       "category": "音乐",
       "platforms": [
         "Windows",
@@ -37,8 +37,8 @@
       "name": "Monica",
       "developer": "Joyin · S",
       "description": "开源密码管理器，支持本地密码库和两步验证码。",
-      "url": "https://monica-pass.github.io/MonicaDocs/",
-      "icon": "https://monica-pass.github.io/MonicaDocs/monica-logo.png",
+      "url": "https:\/\/monica-pass.github.io\/MonicaDocs\/",
+      "icon": "https:\/\/monica-pass.github.io\/MonicaDocs\/monica-logo.png",
       "category": "密码",
       "platforms": [
         "Android"
@@ -52,14 +52,12 @@
       "name": "Minecraft",
       "developer": "Mojang",
       "description": "《我的世界》手机版基岩版，支持生存、创造和联机。",
-      "url": "https://www.minecraft.net/en-us/download",
-      "icon": "https://play-lh.googleusercontent.com/tI4StRSPVhpGJH5R013naszLUawOjao1ya8FvyaNO7XY_cJFHFqo1EFaEJv_7zz3rRJ5lEpLiw14ZqQLCOYc=w240-h480",
+      "url": "https:\/\/bbk.endyun.ltd\/main",
+      "icon": "https:\/\/play-lh.googleusercontent.com\/tI4StRSPVhpGJH5R013naszLUawOjao1ya8FvyaNO7XY_cJFHFqo1EFaEJv_7zz3rRJ5lEpLiw14ZqQLCOYc=w240-h480",
       "category": "游戏",
       "platforms": [
         "Android"
-      ],
-      "tags": []
+      ]
     }
-  ],
-  "premiumApps": []
+  ]
 }
