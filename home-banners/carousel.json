@@ -17,6 +17,15 @@
       "action": {
         "type": "none"
       }
+    },
+    {
+      "id": "banner-4012dc89-7db8-4da1-ac0a-1865ce984ed5",
+      "image": "img-45477de7-916e-425c-b215-6a21d9e287e3.webp",
+      "title": "轮播图3",
+      "summary": "无",
+      "action": {
+        "type": "none"
+      }
     }
   ]
 }
