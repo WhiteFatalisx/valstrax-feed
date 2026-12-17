@@ -8,6 +8,15 @@
       "action": {
         "type": "none"
       }
+    },
+    {
+      "id": "banner-56f42b07-1ef0-45cf-b98a-9f24a0e8a41c",
+      "image": "img-4ba82f09-aa3f-4241-bda7-eadfea92f792.webp",
+      "title": "轮播图2",
+      "summary": "无",
+      "action": {
+        "type": "none"
+      }
     }
   ]
 }
