@@ -58,6 +58,20 @@
       "platforms": [
         "Android"
       ]
+    },
+    {
+      "id": "app-8dd78c5e-4f0e-44a4-8dc3-d93160adfec2",
+      "name": "随地大小签",
+      "url": "https:\/\/github.com\/aquamarine5\/ChaoxingSignFaker",
+      "description": "伪造学习通的签到活动@学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能",
+      "developer": "aquamarine5",
+      "tags": [
+        "学习",
+        "工具"
+      ],
+      "platforms": [
+        "Android"
+      ]
     }
   ]
 }
