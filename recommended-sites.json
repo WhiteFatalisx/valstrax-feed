@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "sites": [
+    {
+      "id": "ao3",
+      "name": "AO3",
+      "description": "非营利同人作品档案，可按原作、语言、标签和分级找文。",
+      "tags": [
+        "小说",
+        "代理"
+      ],
+      "r18": true,
+      "premiumUrl": "https://archiveofourown.org/"
+    },
+    {
+      "id": "e-hentai",
+      "name": "E-hentai",
+      "description": "漫画、插画站。",
+      "tags": [
+        "漫画",
+        "代理"
+      ],
+      "r18": true,
+      "premiumUrl": "https://e-hentai.org/"
+    },
+    {
+      "id": "fanqie",
+      "name": "番茄小说",
+      "description": "中文网文平台，可按题材或榜单找小说。",
+      "tags": [
+        "小说",
+        "直连"
+      ],
+      "r18": false,
+      "url": "https://fanqienovel.com/"
+    },
+    {
+      "id": "haitang",
+      "name": "海棠文学城",
+      "description": "繁体中文原创小说站，可按作者、题材和连载状态找文。",
+      "tags": [
+        "小说",
+        "代理"
+      ],
+      "r18": true,
+      "premiumUrl": "https://www.lmebooks.com/"
+    },
+    {
+      "id": "hanwujinian",
+      "name": "寒武纪年",
+      "description": "可读中文原创小说，也有有声小说和广播剧。",
+      "tags": [
+        "小说",
+        "直连"
+      ],
+      "r18": false,
+      "url": "https://m.hanwujinian.com/"
+    },
+    {
+      "id": "jimeiping",
+      "name": "集美评",
+      "description": "可以逛书评、小说榜单和求书区，也有用户分享的 TXT 文包。",
+      "tags": [
+        "小说"
+      ],
+      "r18": false,
+      "url": "https://qqditu.com/"
+    },
+    {
+      "id": "mirror-fiction",
+      "name": "镜文学",
+      "description": "繁体中文原创小说和漫画平台，收录推理、奇幻、爱情等题材。",
+      "tags": [
+        "小说",
+        "漫画",
+        "代理"
+      ],
+      "r18": false,
+      "url": "https://www.mirrorfiction.com/"
+    },
+    {
+      "id": "jjwxc",
+      "name": "晋江文学城",
+      "description": "原创小说阅读平台，有言情、悬疑、幻想等题材的连载和完结作品。",
+      "tags": [
+        "小说",
+        "直连"
+      ],
+      "r18": false,
+      "url": "https://m.jjwxc.net/"
+    },
+    {
+      "id": "manta",
+      "name": "Manta",
+      "description": "以英文条漫为主，可从首页查看连载和完结作品。",
+      "tags": [
+        "漫画",
+        "代理"
+      ],
+      "r18": false,
+      "url": "https://manta.net/"
+    },
+    {
+      "id": "myrics",
+      "name": "米国度",
+      "description": "繁体中文原创小说平台，有连载、完结作品和排行榜。",
+      "tags": [
+        "小说",
+        "代理"
+      ],
+      "r18": true,
+      "premiumUrl": "https://www.myrics.com/"
+    },
+    {
+      "id": "pixiv-novels",
+      "name": "Pixiv 小说",
+      "description": "Pixiv 官方小说区，可以按标签和语言找原创和同人作品。",
+      "tags": [
+        "小说",
+        "代理"
+      ],
+      "r18": true,
+      "premiumUrl": "https://www.pixiv.net/novel/"
+    },
+    {
+      "id": "po18",
+      "name": "PO18",
+      "description": "繁体中文原创小说站。",
+      "tags": [
+        "小说",
+        "代理"
+      ],
+      "r18": true,
+      "premiumUrl": "https://www.po18.tw/"
+    },
+    {
+      "id": "shubl",
+      "name": "书耽",
+      "description": "中文原创小说平台，有连载、完结作品和作品榜单。",
+      "tags": [
+        "小说",
+        "直连"
+      ],
+      "r18": false,
+      "url": "https://www.shubl.com/"
+    },
+    {
+      "id": "tapas",
+      "name": "Tapas",
+      "description": "在线读英文漫画和小说，有平台原创，也有独立作者连载。",
+      "tags": [
+        "小说",
+        "漫画",
+        "代理"
+      ],
+      "r18": false,
+      "url": "https://tapas.io/"
+    },
+    {
+      "id": "tianxilang",
+      "name": "添喜郎",
+      "description": "提供小说浏览和电子书下载。",
+      "tags": [
+        "小说",
+        "下载站",
+        "直连"
+      ],
+      "r18": false,
+      "url": "https://www.txl1.com/"
+    },
+    {
+      "id": "webtoon",
+      "name": "WEBTOON",
+      "description": "英文条漫平台，可以读原创连载，也可以逛独立作者区。",
+      "tags": [
+        "漫画",
+        "代理"
+      ],
+      "r18": false,
+      "url": "https://www.webtoons.com/"
+    },
+    {
+      "id": "changpei",
+      "name": "长佩文学",
+      "description": "原创小说阅读平台，可以浏览新书、榜单和完结作品。",
+      "tags": [
+        "小说",
+        "直连"
+      ],
+      "r18": false,
+      "url": "https://m.gongzicp.com/"
+    }
+  ]
+}
