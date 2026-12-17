@@ -1,0 +1,17 @@
+{
+  "packages": {
+    "app.valstrax.box": {
+      "versionName": "26.12.18.4",
+      "buildCode": 245,
+      "publishedAt": "2026-12-18T02:23:04+08:00",
+      "changes": [
+        "远程配置迁移至 GitHub。",
+        "为受支持的 GitHub 资源增加连接回退。"
+      ],
+      "downloadUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.4/Valstrax-26.12.18.4.apk",
+      "apkUrl": "https://github.com/WhiteFatalisx/valstrax-feed/releases/download/v26.12.18.4/Valstrax-26.12.18.4.apk",
+      "forceUpdate": false,
+      "autoCheck": true
+    }
+  }
+}
