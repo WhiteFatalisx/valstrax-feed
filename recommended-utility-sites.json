@@ -121,6 +121,16 @@
         "直连"
       ],
       "url": "https:\/\/game.hullqin.cn\/"
+    },
+    {
+      "id": "site-6f60623c",
+      "name": "卫戍协议网页端",
+      "description": "明日方舟卫戍协议在线网页端",
+      "tags": [
+        "游戏",
+        "直连"
+      ],
+      "url": "https:\/\/ark.minyako.top\/"
     }
   ]
 }
