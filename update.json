@@ -1,16 +1,16 @@
 {
   "packages": {
     "app.valstrax.box": {
-      "versionName": "26.12.18.15",
-      "buildCode": 246,
+      "versionName": "26.12.18.44",
+      "buildCode": 285,
       "publishedAt": "2026-12-18T02:23:04+08:00",
       "changes": [
-        "新增网络设置"
+        "新增小游戏"
       ],
-      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.5\/Valstrax-26.12.18.5.apk",
+      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.44\/Valstrax-26.12.18.44.apk",
       "forceUpdate": true,
       "autoCheck": true,
-      "updatedAt": "2026-12-18 02:50",
+      "updatedAt": "2026-12-18 16:44",
       "history": [
         {
           "versionName": "26.12.18.4",
@@ -24,9 +24,21 @@
           "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.4\/Valstrax-26.12.18.4.apk",
           "forceUpdate": false,
           "autoCheck": true
+        },
+        {
+          "versionName": "26.12.18.15",
+          "buildCode": 246,
+          "updatedAt": "2026-12-18 02:50",
+          "changes": [
+            "新增网络设置"
+          ],
+          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.5\/Valstrax-26.12.18.5.apk",
+          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.5\/Valstrax-26.12.18.5.apk",
+          "forceUpdate": true,
+          "autoCheck": true
         }
       ],
-      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.5\/Valstrax-26.12.18.5.apk"
+      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/valstrax-feed\/releases\/download\/v26.12.18.44\/Valstrax-26.12.18.44.apk"
     }
   }
 }
