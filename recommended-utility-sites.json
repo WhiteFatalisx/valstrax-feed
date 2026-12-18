@@ -111,6 +111,16 @@
         "工具",
         "直连"
       ]
+    },
+    {
+      "id": "site-9d1b4dde",
+      "name": "桌游合集",
+      "description": "在线桌游",
+      "tags": [
+        "游戏",
+        "直连"
+      ],
+      "url": "https:\/\/game.hullqin.cn\/"
     }
   ]
 }
