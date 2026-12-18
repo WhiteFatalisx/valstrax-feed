@@ -5,7 +5,7 @@
       "id": "ai-chatgpt",
       "name": "ChatGPT",
       "description": "OpenAI 的 AI 助手，可对话、写作、分析文件和生成图片。",
-      "url": "https://chatgpt.com/",
+      "url": "https:\/\/chatgpt.com\/",
       "tags": [
         "AI",
         "代理"
@@ -15,7 +15,7 @@
       "id": "ai-claude",
       "name": "Claude",
       "description": "Anthropic 的 AI 助手，适合读长文档、写作和编程。",
-      "url": "https://claude.ai/",
+      "url": "https:\/\/claude.ai\/",
       "tags": [
         "AI",
         "代理"
@@ -25,7 +25,7 @@
       "id": "site-fed51d1f",
       "name": "DeepSeek",
       "description": "大肥鱼",
-      "url": "https://www.deepseek.com/",
+      "url": "https:\/\/www.deepseek.com\/",
       "tags": [
         "AI",
         "直连"
@@ -35,7 +35,7 @@
       "id": "ai-doubao",
       "name": "豆包",
       "description": "字节跳动的 AI 助手，可对话、写作、识图和生成图片。",
-      "url": "https://www.doubao.com/",
+      "url": "https:\/\/www.doubao.com\/",
       "tags": [
         "AI",
         "直连"
@@ -45,7 +45,7 @@
       "id": "ai-gemini",
       "name": "Gemini",
       "description": "Google 的 AI 助手，可以问答、看图和整理资料。",
-      "url": "https://gemini.google.com/",
+      "url": "https:\/\/gemini.google.com\/",
       "tags": [
         "AI",
         "代理"
@@ -55,7 +55,7 @@
       "id": "ai-grok",
       "name": "Grok",
       "description": "xAI 的 AI 助手，可用来查实时信息、对话和生成图片。",
-      "url": "https://grok.com/",
+      "url": "https:\/\/grok.com\/",
       "tags": [
         "AI",
         "代理"
@@ -65,7 +65,7 @@
       "id": "ai-kimi",
       "name": "Kimi",
       "description": "月之暗面的 AI 助手，适合阅读长文档、搜索资料和写代码。",
-      "url": "https://www.kimi.com/",
+      "url": "https:\/\/www.kimi.com\/",
       "tags": [
         "AI",
         "直连"
@@ -75,7 +75,7 @@
       "id": "ai-perplexity",
       "name": "Perplexity",
       "description": "会列出来源的 AI 搜索，适合查资料和追问。",
-      "url": "https://www.perplexity.ai/",
+      "url": "https:\/\/www.perplexity.ai\/",
       "tags": [
         "AI",
         "代理"
@@ -85,7 +85,7 @@
       "id": "ai-qianwen",
       "name": "千问",
       "description": "阿里旗下的 AI 助手，可问答、读文件和生成内容。",
-      "url": "https://www.qianwen.com/",
+      "url": "https:\/\/www.qianwen.com\/",
       "tags": [
         "AI",
         "直连"
@@ -95,7 +95,7 @@
       "id": "recovered-temp-mail",
       "name": "临时邮箱站",
       "description": "使用临时邮箱注册、收件",
-      "url": "https://temp-mail.org/",
+      "url": "https:\/\/temp-mail.org\/",
       "tags": [
         "工具",
         "直连"
@@ -103,9 +103,9 @@
     },
     {
       "id": "recovered-ezgif",
-      "name": "图标编辑站",
+      "name": "图片编辑站",
       "description": "格式转换、图片制作、修改、压缩等多功能工具站",
-      "url": "https://ezgif.com/",
+      "url": "https:\/\/ezgif.com\/",
       "tags": [
         "媒体",
         "工具",
